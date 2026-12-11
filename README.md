@@ -8,4 +8,4 @@ GoPlay pursues a philosophy of simple, straightforward games, which can be found
 The games use de format ``g/game-name/index.html``
 The Page use a modern UI and desing **2020+**
 
-all source under [**MPL 2.0**](https://github.com/CoderA64/GoPlay/LICENSE)
+all source under [**MPL 2.0**](https://github.com/CoderA64/GoPlay/Blob/Main/LICENSE)
